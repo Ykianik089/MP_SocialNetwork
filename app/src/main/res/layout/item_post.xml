@@ -50,6 +50,8 @@
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="Категория"
                 android:textColor="@color/text_secondary" />
@@ -78,4 +80,3 @@
 
     </LinearLayout>
 </androidx.cardview.widget.CardView>
-

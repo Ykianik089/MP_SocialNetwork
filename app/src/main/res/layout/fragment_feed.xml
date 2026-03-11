@@ -37,27 +37,37 @@
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_all"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="@string/chip_all"
                 android:checked="true" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_digital"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="@string/chip_digital" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_traditional"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="@string/chip_traditional" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_sketch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="@string/chip_sketch" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_3d"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
                 style="@style/Widget.MaterialComponents.Chip.Choice"
                 android:text="@string/chip_3d" />
         </com.google.android.material.chip.ChipGroup>
@@ -69,4 +79,3 @@
         android:layout_height="0dp"
         android:layout_weight="1" />
 </LinearLayout>
-
