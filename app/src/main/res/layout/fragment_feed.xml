@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_main"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="8dp">
+
+    <TextView
+        android:id="@+id/text_feed_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SpectrumSoul"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center_horizontal"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:overScrollMode="never"
+        android:paddingBottom="8dp">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_categories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            app:singleSelection="true"
+            app:selectionRequired="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_all"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:text="@string/chip_all"
+                android:checked="true" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_digital"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:text="@string/chip_digital" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_traditional"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:text="@string/chip_traditional" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_sketch"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:text="@string/chip_sketch" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_3d"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:text="@string/chip_3d" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_feed"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
+

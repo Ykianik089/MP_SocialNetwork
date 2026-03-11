@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">SpectrumSoul</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_feed">Лента</string>
+    <string name="nav_create">Создать</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Category chips -->
+    <string name="chip_all">Всё</string>
+    <string name="chip_digital">Цифровой рисунок</string>
+    <string name="chip_traditional">Традишка</string>
+    <string name="chip_sketch">Скетч</string>
+    <string name="chip_3d">3D</string>
+
+    <!-- Create post -->
+    <string name="create_post">Создать пост</string>
+    <string name="description_hint">Описание работы</string>
+    <string name="category_hint">Категория</string>
+    <string name="publish">Опубликовать</string>
+
+    <!-- Profile -->
+    <string name="profile_user_name">SpectrumSoul User</string>
+    <string name="profile_edit">Редактировать профиль</string>
+    <string name="profile_grid_desc">Сетка работ пользователя</string>
+
+    <!-- Detail -->
+    <string name="detail_back">Назад</string>
+    <string name="like">Лайк</string>
+    <string name="detail_title">Детали работы</string>
+
+    <!-- Create -->
+    <string name="create_post_title">Новая работа</string>
+    <string name="description_label">Описание:</string>
+    <string name="create_image_placeholder">+ Добавить изображение (заглушка)</string>
+
+    <!-- Category -->
+    <string name="category_title_placeholder">Категория:</string>
+
+    <!-- Leftover titles for old navigation graph (not used in UI now, only to satisfy resources) -->
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+</resources>

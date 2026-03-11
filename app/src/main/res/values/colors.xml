@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Reuse material names but with greenish palette -->
+    <color name="purple_200">#C8E6C9</color>
+    <color name="purple_500">#A5D6A7</color>
+    <color name="purple_700">#81C784</color>
+    <color name="teal_200">#E8F5E9</color>
+    <color name="teal_700">#66BB6A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Placeholder colors for artwork cards -->
+    <color name="art_red">#FF6F61</color>
+    <color name="art_blue">#4A90E2</color>
+    <color name="art_green">#7ED321</color>
+    <color name="art_yellow">#F8E71C</color>
+    <color name="art_purple">#9B59B6</color>
+
+    <!-- SpectrumSoul specific UI colors -->
+    <color name="background_main">#FFFFFF</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="divider_soft">#F5F5F5</color>
+    <color name="accent_light">#E8F5E9</color>
+    <color name="accent_button">#A5D6A7</color>
+    <color name="text_primary">#424242</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="icon_inactive">#757575</color>
+    <color name="icon_active">#81C784</color>
+</resources>
